@@ -22,7 +22,7 @@
 <ul>
 <li>your iPhone model,</li>
 <li>your iOS version,</li>
-<li>the app version (shown at the bottom of the More tab),</li>
+<li>the app version (in More → Settings, under "About"),</li>
 <li>and your Apple Watch model and watchOS version, if the question concerns the watch.</li>
 </ul>
 <p>There is no account and the developer holds none of your data, so nothing can be looked up on your behalf: every answer starts from what you describe. The app requires iOS 26 or later; the watch app requires watchOS 11.6 or later.</p>
@@ -32,19 +32,22 @@
 <h2>Frequently asked questions</h2>
 
 <h3>Why does the app use my location in the background?</h3>
-<p>So a workout keeps recording with the screen locked or the phone in your pocket. Recording runs only during a workout (and its start countdown), and iOS shows the standard location indicator the whole time. Location permission is "While Using the App"; you can withdraw it in Settings → Privacy &amp; Security → Location Services → Running7277 — the app then still shows your history but cannot record new workouts.</p>
+<p>So a workout keeps recording with the screen locked or the phone in your pocket. Recording runs only during a workout (and its start countdown), and iOS shows the standard location indicator the whole time. Location permission is "While Using the App"; you can withdraw it in Settings → Privacy &amp; Security → Location Services → Running7277 — the app then still shows your history but cannot record new GPS workouts.</p>
 
 <h3>What does the Apple Watch app do?</h3>
 <p>It mirrors the workout running on your iPhone — distance, duration, pace, coach status — and lets you pause, resume or stop it from your wrist. It sends no sensor data and stores nothing on the watch. The Lock Screen Live Activity shows the same metrics, without any position.</p>
 
-<h3>How do backups and the secret phrase work?</h3>
-<p>Encrypted backups are protected by a secret phrase that the app generates and keeps in this iPhone's keychain, behind Face ID or your passcode — it is never synced, never included in device backups, and never known to the developer. Keep a copy of it somewhere safe: if it is lost or reset, existing encrypted backups become permanently unreadable and nobody can recover them. Plain and anonymized exports open without a phrase.</p>
+<h3>How do backups and the passphrase work?</h3>
+<p>Encrypted backups are protected by a passphrase that the app generates, or that you choose, and keeps in this iPhone's keychain, behind Face ID or your passcode: it is never synced, never moves to another device, and is never known to the developer. It stays in the keychain even if you delete the app. "Show passphrase", in More → Backup, displays it so you can store it somewhere safe, for example in a password manager: without it, an encrypted backup cannot be opened on another iPhone. "Reset" removes it from the iPhone: encrypted backups then open only with the passphrase you stored elsewhere; without it, nobody can recover them, the developer included. With "Copy to iCloud Drive", each encrypted backup also goes to the Running7277 folder of your iCloud Drive. Raw and anonymous backups open without a passphrase and never go to iCloud Drive.</p>
+
+<h3>How do I erase everything?</h3>
+<p>The app has no single button that erases everything. "Reset" the passphrase, in More → Backup; erase the copies in iCloud Drive, from the app or by deleting the Running7277 folder in Files; then delete the app, which takes its database, backups and offline maps with it. Details are in the <a href="privacy.html">privacy policy</a>.</p>
 
 <h3>My GPX file will not import</h3>
 <p>The app reads standard GPX files (tracks or routes) from Strava, Komoot, Visorando, Google Maps and similar tools, picked through the Files app or iCloud Drive. Files over 20 MB are refused. If a file is refused, try exporting it again from its source as plain GPX; if it still fails, send it along with your message if its content is not private.</p>
 
 <h3>Does the app send my data anywhere?</h3>
-<p>No. There is no account, no analytics, no advertising, and no developer server. The only data that leaves the device goes to Apple services: place-name lookup for workout start and end points, Apple Maps tiles, and your own iPhone backup. Details are in the <a href="privacy.html">privacy policy</a>.</p>
+<p>Not to the developer: there is no account, no analytics, no advertising, and no developer server. What leaves the iPhone goes to Apple services: place-name lookup for workout start and end points and for the starting point of imported routes, Apple Maps tiles, your own iPhone backup and, if you turn it on, the copy of your encrypted backups in your iCloud Drive. And when you prepare the offline map of a route, the app asks IGN for the IGN map tiles around that route, and nothing else. Details are in the <a href="privacy.html">privacy policy</a>.</p>
 </section>
 </main>
 <footer>
