@@ -4,6 +4,7 @@
 #   2. every relative href/src points to an existing file; no root-relative path (the site lives under /dletmeapps-legal/)
 #   3. every privacy page carries the eight required sections, by id
 #   4. every page shows the support address; every support page shows the name
+#   5. every support page shows the date of its last update, like every privacy page (id="updated", checked in 3)
 set -u
 cd "$(dirname "$0")/.." || exit 2
 
@@ -49,10 +50,16 @@ for f in $pages; do
   case $(basename "$f") in
     support*.html) grep -q "$NAME" "$f" || ko "$f: name missing" ;;
   esac
+
+  # 5. date of the last update on support pages
+  case $(basename "$f") in
+    support*.html)
+      grep -qE '<p class="meta"[^>]*>[^<]*20[0-9][0-9]' "$f" || ko "$f: date of last update missing" ;;
+  esac
 done
 
 if [ "$fail" -eq 0 ]; then
-  printf 'OK  %s pages: well-formed, links resolve, sections and contact present\n' "$count"
+  printf 'OK  %s pages: well-formed, links resolve, sections, contact and dates present\n' "$count"
   exit 0
 fi
 exit 1
