@@ -15,6 +15,7 @@
 </header>
 <main>
 <h1>Running7277 · Support</h1>
+<p class="meta" id="updated">Last updated: 29 November 2026</p>
 
 <section id="contact">
 <h2>Contact</h2>
@@ -25,7 +26,7 @@
 <li>the app version (in More → Settings, under "About"),</li>
 <li>and your Apple Watch model and watchOS version, if the question concerns the watch.</li>
 </ul>
-<p>There is no account and the developer holds none of your data, so nothing can be looked up on your behalf: every answer starts from what you describe. The app requires iOS 26 or later; the watch app requires watchOS 11.6 or later.</p>
+<p>There is no account and the developer has no access to your workouts, so nothing can be looked up on your behalf: every answer starts from what you describe. The app requires iOS 26 or later; the watch app requires watchOS 11.6 or later.</p>
 </section>
 
 <section id="faq">
@@ -41,13 +42,16 @@
 <p>Encrypted backups are protected by a passphrase that the app generates, or that you choose, and keeps in this iPhone's keychain, behind Face ID or your passcode: it is never synced, never moves to another device, and is never known to the developer. It stays in the keychain even if you delete the app. "Show passphrase", in More → Backup, displays it so you can store it somewhere safe, for example in a password manager: without it, an encrypted backup cannot be opened on another iPhone. "Reset" removes it from the iPhone: encrypted backups then open only with the passphrase you stored elsewhere; without it, nobody can recover them, the developer included. With "Copy to iCloud Drive", each encrypted backup also goes to the Running7277 folder of your iCloud Drive. Raw and anonymous backups open without a passphrase and never go to iCloud Drive.</p>
 
 <h3>How do I erase everything?</h3>
-<p>The app has no single button that erases everything. "Reset" the passphrase, in More → Backup; erase the copies in iCloud Drive, from the app or by deleting the Running7277 folder in Files; then delete the app, which takes its database, backups and offline maps with it. Details are in the <a href="privacy.html">privacy policy</a>.</p>
+<p>The app has no single button that erases everything. "Reset" the passphrase, in More → Backup; erase the copies in iCloud Drive, from the app or by deleting the Running7277 folder in Files; then delete the app, which takes its database, backups and offline maps with it. Backups of the iPhone already made, in iCloud or on a computer, keep what they contained. Details are in the <a href="privacy.html">privacy policy</a>.</p>
 
 <h3>My GPX file will not import</h3>
 <p>The app reads standard GPX files (tracks or routes) from Strava, Komoot, Visorando, Google Maps and similar tools, picked through the Files app or iCloud Drive. Files over 20 MB are refused. If a file is refused, try exporting it again from its source as plain GPX; if it still fails, send it along with your message if its content is not private.</p>
 
 <h3>Does the app send my data anywhere?</h3>
-<p>Not to the developer: there is no account, no analytics, no advertising, and no developer server. What leaves the iPhone goes to Apple services: place-name lookup for workout start and end points and for the starting point of imported routes, Apple Maps tiles, your own iPhone backup and, if you turn it on, the copy of your encrypted backups in your iCloud Drive. And when you prepare the offline map of a route, the app asks IGN for the IGN map tiles around that route, and nothing else. Details are in the <a href="privacy.html">privacy policy</a>.</p>
+<p>Not to the developer: there is no account, no analytics, no advertising, and no developer server. What leaves the iPhone goes to Apple services: place-name lookup for workout start and end points and for the starting point of imported routes, Apple Maps tiles, your own iPhone backup and, if you turn it on, the copy of your encrypted backups in your iCloud Drive. And when you prepare the offline map of a route, the app asks IGN for the IGN map tiles around that route, and nothing else. During a TestFlight test, it is Apple that passes on to the developer who you are, if you were invited by email, the app's usage and crashes, and what you choose to send. Details are in the <a href="privacy.html">privacy policy</a>.</p>
+
+<h3>I am testing the app through TestFlight: how do I report a problem?</h3>
+<p>Take a screenshot in the app: TestFlight offers to send it with a comment, which reaches the developer through Apple. After a crash, TestFlight also offers to send a comment.</p>
 </section>
 </main>
 <footer>
