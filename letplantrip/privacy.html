@@ -15,7 +15,7 @@
 </header>
 <main>
 <h1>letplantrip · Privacy Policy</h1>
-<p class="meta" id="updated">Last updated: 19 November 2026</p>
+<p class="meta" id="updated">Last updated: 29 November 2026</p>
 
 <section id="data">
 <h2>What data the app handles</h2>
@@ -23,12 +23,13 @@
 <ul>
 <li><strong>Trips</strong>: name, dates or length, first and last day, the cities of the way out and back, and a cover photo chosen among the photos that ship with the app.</li>
 <li><strong>Stops and journeys</strong>: each stop's name, nights, note and position on the map; between stops, the means of transport, the local times as on your ticket, a flight or train number, nights on the road and a note.</li>
-<li><strong>Places and days</strong>: each place's name, category, note, link, postal address, position on the map and the days it is planned on; the things to do on each day, with their time and comment.</li>
-<li><strong>The Account screen</strong>: an optional name, which is not included in the backups you make, and your settings for appearance, lock and reminders.</li>
+<li><strong>Places and days</strong>: each place's name, category, note, link, postal address, position on the map and the days it is planned on; the things to do on each day, with their time and comment. A stop or a place created with an earlier version of the app may still carry an origin and a priority: the app no longer shows them or asks for them, but they stay in the database and in your backups.</li>
+<li><strong>Your settings</strong>, kept apart from the database and out of the backups you make: appearance, lock, reminders, the maps app chosen for “Directions”, the copy to iCloud Drive with the names of the copies already made, and which trip you opened last.</li>
+<li><strong>The list of your trips and their stops</strong>, by name, kept apart for the share sheet: it is what lets you choose where a shared place goes, even while the app is locked. A place you have just shared waits there until you next open the app.</li>
 <li><strong>Backups you make yourself</strong>: files holding all your trips, encrypted with your recovery phrase.</li>
-<li><strong>The recovery phrase</strong>, made at random by the app, and a marker of this iPhone (the date and time the app first needed it, usually at your first backup), both in this iPhone's keychain. The marker appears in the names of backup files, so the app can tell its own copies from those of your other iPhones.</li>
+<li><strong>The recovery phrase</strong>, made at random by the app, and a marker of this iPhone (the date and time the app first needed it, usually at your first backup), both in this iPhone's keychain. The marker appears in the names of backup files, so the app can tell its own copies from those of your other iPhones. If you change the phrase, the earlier ones stay there too, so that your earlier backups still open on this iPhone.</li>
 </ul>
-<p>There is no account, no sign-in, and the developer has no server: the app sends nothing to the developer. It has no advertising and no analytics, embeds no third-party code, and is not directed at children; whatever your age, nothing is collected by the developer.</p>
+<p>There is no account, no sign-in, and the developer has no server: the app sends nothing to the developer. It has no advertising and no analytics, embeds no third-party code, and is not directed at children; whatever your age, the app collects nothing for the developer. What Apple passes on to the developer during a TestFlight test is described below.</p>
 </section>
 
 <section id="collection">
@@ -43,7 +44,7 @@
 
 <section id="purposes">
 <h2>What the data is used for</h2>
-<p>Everything serves the app's visible features and nothing else: building your trip stop by stop and day by day, the map of your stops and places, ideas of places near the stop where you sleep, backups and their reminders, and the lock of the app. There is no profiling, no advertising, and no sharing for any other purpose.</p>
+<p>Everything serves the app's visible features and nothing else: building your trip stop by stop and day by day, the map of your stops and places, with its image kept for when you are offline, the route to a place through “Directions”, ideas of places near the stop where you sleep, backups and their reminders, the reminder the day before a departure, and the lock of the app. There is no profiling, no advertising, and no sharing for any other purpose.</p>
 </section>
 
 <section id="third-parties">
@@ -51,26 +52,32 @@
 <p>No third party receives your trips. The app makes a few connections, each for one feature, and adds no account or identifier of its own to them:</p>
 <ul>
 <li><strong>Apple Maps tiles</strong>: map backgrounds are loaded from Apple while the Map tab is on screen.</li>
-<li><strong>Apple Maps search</strong>: to place your stops and places on the map, the app sends Apple a stop's name, or a place's postal address, then the place's name when it has no address or its address was not found, with the area where to look, and nothing else; once for each name or address, when the Map tab opens. The Maps search, opened from the Map tab or from a day, sends Apple the name of the stop or place you are placing as soon as it opens, then what you type in it, as you type, with the region of your trip as a hint.</li>
+<li><strong>The image of the map</strong>: when the Map tab is open and your iPhone is online, the app asks Apple for an image of the map of your whole trip. The request says which area to show, and nothing of your trip: not its name, not your stops, not your places. The image stays on your iPhone, out of its backups: it is there to show the map offline. It is deleted with the trip, and 30 days after its last day, or after it was made if the trip has no dates.</li>
+<li><strong>Apple Maps search</strong>: to place your stops and places on the map, the app sends Apple a stop's name, or a place's postal address, then the place's name when it has no address or its address was not found, with, for a name, the area where to look, and nothing else; once for each name or address, when the Map tab opens. The Maps search, opened from the Map tab or from a day, sends Apple the name of the stop or place you are placing as soon as it opens, then what you type in it, as you type, with, as a hint, the region of your trip or, for a place, the surroundings of its stop. Choosing a suggestion runs one more search, for its position.</li>
+<li><strong>When you tap “Directions”</strong>, the app hands the place to the maps app you chose in Settings, at “Maps app”. To Apple Maps, chosen at first: the place's position and name, and nothing else. To Google Maps, if you chose it: the position only, without the name; without Google Maps on your iPhone, Apple Maps opens. The maps app works out the route from where you are: it reads your iPhone's location, under its own permission, and it follows its own rules. letplantrip never reads your location, and sends nothing itself for this route.</li>
+<li><strong>A place's link</strong>: “Open the link”, in a place's sheet, opens it outside the app, in your browser or in the app that takes it; the website then sees your visit.</li>
 <li><strong>Google, from the share sheet only</strong>: when you share a Google Maps link, the share sheet sends that link, and only that link, to Google's own addresses, one step at a time, to learn where it leads. It keeps no cookie and reads no page. An address outside Google's official list of domains and its short-link domains (goo.gl, share.google, g.co) is never followed.</li>
 <li><strong>iCloud Drive</strong>, only if you turn on “Copy to iCloud Drive”: each backup, already encrypted with your recovery phrase, is copied to the app's folder in your iCloud Drive, keeping the 10 most recent of this iPhone. Apple stores these files; without your phrase, their content cannot be read.</li>
-<li><strong>Your iPhone backup</strong> (iCloud or computer): as for any app, the app's database, its settings with the optional name, and the backups kept in it are included in the device backup, under the protections Apple applies to it. The recovery phrase never moves to another device; see below.</li>
+<li><strong>Your iPhone backup</strong> (iCloud or computer): as for any app, the app's database, its settings, and the backups kept in it are included in the device backup, under the protections Apple applies to it. The recovery phrase never moves to another device; see below.</li>
 <li><strong>Files and the share sheet</strong>: only when you share a backup, or pick a file to restore, through the picker or share sheet you control.</li>
+<li><strong>The clipboard</strong>, only when you tap “Copy” under your recovery phrase: the phrase stays there for 5 minutes at most, on this iPhone only, without moving to your other devices.</li>
+<li><strong>This policy and the help page</strong>: Settings opens them in Safari. They are served by GitHub Pages, and Safari loads them, not the app.</li>
+<li><strong>Crash reports and TestFlight</strong>: if you agreed, in iPhone Settings, to share analytics with app developers, Apple may send the developer crash reports and usage statistics, collected anonymously. If you test a version through TestFlight, it is TestFlight, not the app, that passes on to the developer: your name and email address if you were invited by email, not if you came through a public link; your iPhone model, a device identifier, its iOS version and its language; the version you installed, the number of installs, of sessions and of crashes, and the logs of those crashes. You cannot refuse this, except by no longer testing. And, only when you choose to send them, your screenshots and comments, with the state of the iPhone at that moment: time zone, carrier, connection type, battery, free space, processor type, screen resolution, and how long the app had been open. A screenshot shows what is on screen, your trips included. The developer uses all this only to fix the app and passes it on to no one: Apple does not allow it.</li>
 </ul>
 </section>
 
 <section id="retention">
 <h2>How long it is kept, and how to delete</h2>
-<p>Data stays on your iPhone until you delete it. You can delete a trip, a stop, a place or a backup in the app. Deleting the app removes its database and the backups kept in it from the iPhone. Copies in iCloud Drive stay until you delete them: in the app, with “Delete everywhere” on a backup, or by turning off “Copy to iCloud Drive” and choosing “Delete the copies”; or in the Files app.</p>
-<p>The recovery phrase is kept in this iPhone's keychain, behind Face ID or your passcode, and never moves to another device. Unlike the rest, iOS keeps it after the app is deleted, along with the marker of this iPhone: reinstalled on the same iPhone, the app finds them again and opens your earlier backups. If it is lost, encrypted backups cannot be opened by anyone, the developer included.</p>
+<p>Data stays on your iPhone until you delete it. You can delete a trip, a stop, a place or a backup in the app. Deleting the app removes its database and the backups kept in it from the iPhone. Copies in iCloud Drive stay until you delete them: in the app, with “Delete everywhere” on a backup, or by turning off “Copy to iCloud Drive” and choosing “Delete the copies”; or in the Files app. A “Delete everywhere” that iCloud could not carry out at once is done the next time the app comes back to the foreground, even if you turned the copy off in the meantime: the app then goes to iCloud only to erase that copy. If the app can no longer open its database and you choose “Start over with a new store”, the old database is set aside in the app's folder: the app no longer touches it and does not erase it, and it goes when you delete the app. What Apple passes on during a TestFlight test is kept by Apple, which says it keeps feedback for one year, and may keep crash logs and usage data until the bugs are fixed.</p>
+<p>The recovery phrase is kept in this iPhone's keychain, behind Face ID, Touch ID or your passcode, and never moves to another device. Unlike the rest, iOS keeps it after the app is deleted, along with the marker of this iPhone: reinstalled on the same iPhone, the app finds them again and opens your earlier backups. If it is lost, encrypted backups cannot be opened by anyone, the developer included.</p>
 </section>
 
 <section id="consent">
 <h2>Your permissions and how to withdraw them</h2>
 <ul>
-<li><strong>Face ID</strong>: used to open the app when it is locked and to turn the lock on or off, and to read your recovery phrase: for each backup after the first, to open a backup, and to show, check or change the phrase. iOS asks for your permission the first time. Withdraw it in Settings → Face ID &amp; Passcode → Other Apps; the app then asks for your passcode instead.</li>
-<li><strong>Notifications</strong>: asked only when you first choose how often to be reminded of backups. Reminders are scheduled on the iPhone and never mention a trip. Withdraw them in Settings → Notifications → letplantrip.</li>
-<li><strong>iCloud Drive</strong>: off until you turn on “Copy to iCloud Drive” in Account; turn it off there at any time.</li>
+<li><strong>Face ID or Touch ID</strong>: used to open the app when it is locked and to turn the lock on or off, and to read your recovery phrase: for each backup after the first, to open a backup, and to show, check or change the phrase. On an iPhone that has neither, the iPhone passcode is used. For Face ID, iOS asks for your permission the first time: withdraw it in iPhone Settings → Face ID &amp; Passcode → Other Apps; the app then asks for your passcode instead.</li>
+<li><strong>Notifications</strong>: asked when you first choose how often to be reminded of backups, or first turn on “Reminder the day before a departure”. Reminders are scheduled on the iPhone. Those for backups and the one for the recovery phrase never mention a trip. The reminder the day before a departure, off until you turn it on in Settings, writes the name of your trip in its notification and, if you entered it, your outbound journey: they can be read on the lock screen. Withdraw them in iPhone Settings → Notifications → letplantrip.</li>
+<li><strong>iCloud Drive</strong>: off until you turn on “Copy to iCloud Drive” in Settings, under Backups; turn it off there at any time.</li>
 </ul>
 <p>The app asks for nothing else: no location, no camera, no photo library, no contacts, no microphone. It keeps no log of your trips: on an error, it leaves a short technical message in the iPhone's own log, with an error description or code, never the content of your trips.</p>
 </section>
@@ -78,7 +85,7 @@
 <section id="contact">
 <h2>Contact</h2>
 <p>letplantrip is developed by Davy Ushaka Ishimwe. For any question about this policy or your data, write to <a href="mailto:aadlm.ergonomic338@passmail.net">aadlm.ergonomic338@passmail.net</a>. See also the <a href="support.html">support page</a>.</p>
-<p><strong>Your rights.</strong> letplantrip is published by an independent developer based in France. The developer holds no personal data about you, so there is nothing to access, correct, export or erase on your behalf: your data lives on your iPhone, under your control, and you delete it in the app or by deleting the app. For any question or request about your data, write to <a href="mailto:aadlm.ergonomic338@passmail.net">aadlm.ergonomic338@passmail.net</a>. Under the GDPR, you can also lodge a complaint with the French data protection authority, the CNIL (<a href="https://www.cnil.fr/en/">www.cnil.fr/en</a>).</p>
+<p><strong>Your rights.</strong> letplantrip is published by an independent developer based in France. The developer holds no personal data about you, except, during a TestFlight test, what Apple passes on: for any request about that data, write to the address below; to stop, tap “Stop Testing” on the app's information page in TestFlight. For the rest, there is nothing to access, correct, export or erase on your behalf: your data lives on your iPhone, under your control, and you delete it in the app or by deleting the app. For any question or request about your data, write to <a href="mailto:aadlm.ergonomic338@passmail.net">aadlm.ergonomic338@passmail.net</a>. Under the GDPR, you can also lodge a complaint with the French data protection authority, the CNIL (<a href="https://www.cnil.fr/en/">www.cnil.fr/en</a>).</p>
 </section>
 </main>
 <footer>
