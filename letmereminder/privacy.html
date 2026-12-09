@@ -13,19 +13,20 @@
 </header>
 <main>
 <h1>LetMeRemind · Privacy Policy</h1>
-<p class="meta" id="updated">Last updated: 29 November 2026</p>
+<p class="meta" id="updated">Last updated: 9 December 2026</p>
 
 <section id="data">
 <h2>The data the app handles</h2>
-<p>LetMeRemind is an iPhone app, for iOS 26 or later, that keeps track of what comes back: bills, credits, maintenance, contracts, documents. It has no account and no server: everything it handles stays on your iPhone.</p>
+<p>LetMeRemind is an iPhone app, for iOS 26 or later, that keeps track of what comes back: bills, credits, maintenance, contracts, documents. It has no account and no server: what it handles stays on your iPhone, except the copies of your encrypted backups if you turn on “Copy to iCloud Drive.”</p>
 <ul>
 <li><strong>Your items and reminders</strong>: names and subtitles, categories, dates and recurrences, amounts, notes, the information you add to an item (a label and a value, such as a reference or a license plate), a link if you add one, and the history of each due date: paid or done, when, and the amount actually paid.</li>
 <li><strong>Your documents</strong>: PDFs and photos, up to 20 MB each, with their title.</li>
 <li><strong>Your settings</strong>, such as the default time of notifications and the display choices.</li>
+<li><strong>Your backups</strong>, if you make any: files encrypted with your password, of which the app keeps the 10 most recent. To tell which iPhone made a backup, the app gives the iPhone an identifier: the date and time of the moment it creates it, when it first needs one, for a backup or for the copy to iCloud Drive. It is kept in the iPhone’s keychain, for this iPhone only, and it is written in the name of each backup.</li>
 <li><strong>The lock of the app</strong>, if you turn it on: a salted hash of your 6-digit code, the waiting time after wrong codes, and a value, provided by iOS, that changes when the faces of Face ID or the fingerprints of Touch ID change. They are kept in the iPhone’s keychain, for this iPhone only. The app never sees your face, your fingerprints or any biometric data.</li>
 </ul>
 <p>The app uses no location, contacts, calendar, Health data, microphone, or advertising identifier.</p>
-<p>Everything is stored in the space reserved for the app on your iPhone and protected by iOS encryption: the database can be read once the iPhone has been unlocked after it starts, your documents only while the iPhone is unlocked. The app adds no encryption of its own to the database. In the app switcher, the screen of the app is hidden.</p>
+<p>Everything is stored in the space reserved for the app on your iPhone and protected by iOS encryption: the database can be read once the iPhone has been unlocked after it starts, your documents and your backups only while the iPhone is unlocked. The app adds no encryption of its own to the database. In the app switcher, the screen of the app is hidden.</p>
 </section>
 
 <section id="collection">
@@ -36,7 +37,7 @@
 <li><strong>The photo picker</strong> of iOS gives the app only the photo you choose; the app has no access to your photo library. The photo is reduced to at most 2,560 pixels on its longer side and saved as a JPEG.</li>
 <li><strong>The Files app</strong>: you can add a PDF or an image from it, or import a LetMeRemind backup.</li>
 </ul>
-<p>The app collects nothing by itself: no analytics, no tracking, no identifier. It collects no data from anyone, children included.</p>
+<p>The app collects nothing by itself: no analytics, no tracking, no identifier, other than the one it gives your iPhone to name your backups. It collects no data from anyone, children included.</p>
 </section>
 
 <section id="purposes">
@@ -46,7 +47,7 @@
 <li><strong>Notifications</strong>, scheduled on your iPhone up to 90 days ahead, without going through the internet. An ordinary notification shows the name of the reminder, its due date, and the amount. A “Private” reminder only shows “You have a reminder”; a term deposit is “Private” from the moment you create it, and you can turn that off in the reminder. The follow-ups and the return of a snoozed reminder are Time Sensitive notifications, which can come through a Focus.</li>
 <li><strong>Background refresh</strong>: iOS wakes the app when it decides, at the earliest four hours after you leave it, then at most once every four hours, to reschedule your notifications.</li>
 <li><strong>Maintenance</strong>, each time the app opens or comes back to the foreground: it erases what was deleted more than 30 days ago, removes the files of documents that no longer exist, and closes the reminders that have ended.</li>
-<li><strong>Export and import</strong>: you can export your data to a .lmrbackup file (LMRB2 format), encrypted with AES-256-GCM by a key derived from your password (PBKDF2-HMAC-SHA256, 600,000 rounds). The password, 8 characters or more, is never stored: without it, the file can’t be read, and the developer can’t recover it. Without the password, only the date of the export, the version of the app, the settings of the encryption and, for each document, its size and an internal identifier can be read. Your documents are included unless you turn off “Include documents,” and so are the items deleted less than 30 days ago, without the file of a deleted document.</li>
+<li><strong>Backups and import</strong>: in Settings, Backups, “New backup” writes your data to a .lmrbackup file (LMRB2 format), encrypted with AES-256-GCM by a key derived from your password (PBKDF2-HMAC-SHA256, 600,000 rounds). The password, 8 characters or more, is asked for at each backup, and the app never stores it: without it, the file can’t be read, and the developer can’t recover it. Without the password, only the date of the backup, the version of the app, the settings of the encryption and, for each document, its size and an internal identifier can be read. The name of the file says when the backup was made and on which iPhone, named by the date that serves as its identifier. Your documents are included unless you turn off “Include documents,” and so are the items deleted less than 30 days ago, without the file of a deleted document. The backup stays in the app; “Save to Files…” puts a copy where you choose, and “Import” or “Import a file” reads a backup back, with its password.</li>
 <li><strong>Error logs</strong>: when an error occurs, the app writes it to the iPhone’s system log. iOS hides its details by default, which may quote a stored value; the app never sends this log.</li>
 </ul>
 <p>No advertising, no profiling, no sale of data.</p>
@@ -57,9 +58,10 @@
 <p>No one: the developer has no server, and the app sends the developer none of your data. The app contains no third-party code.</p>
 <p>Some Apple services receive a copy, when you use them:</p>
 <ul>
-<li><strong>iPhone backup</strong>: if iCloud Backup or the computer backup is on, iOS copies the data of the app into it, documents included. The app syncs nothing with iCloud: your data is not shared between your devices.</li>
+<li><strong>iPhone backup</strong>: if iCloud Backup or the computer backup is on, iOS copies the data of the app into it, documents included. The app asks iOS to leave out the backups it keeps, which would be duplicates.</li>
+<li><strong>iCloud Drive</strong>, only if you turn on “Copy to iCloud Drive” (Settings, Backups), off by default: the app then copies your backups, already encrypted with your password, to the “LetMeRemind” folder of your iCloud Drive, visible in Files, which keeps the 10 most recent of each iPhone. Apple keeps them in your iCloud account; the developer has no access to them. As long as you have never turned on the copy, the app does not go to iCloud. The app does not sync your data between your devices: once the copy is on, it shows the copies made by another iPhone of the same account, and never removes them on its own. The switch only applies to the iPhone where you turned it on: after a restore onto another iPhone, it is off.</li>
 <li><strong>Lock Screen</strong>: iOS shows the notifications as described above.</li>
-<li><strong>Files and iCloud Drive</strong>: an export goes where you choose.</li>
+<li><strong>Files</strong>: a backup saved with “Save to Files…” goes where you choose.</li>
 <li><strong>Sharing</strong>: the document viewer of iOS lets you share a document, if you do it yourself.</li>
 <li><strong>Your browser</strong> (Safari by default): a link you added to a reminder opens there when you tap it; the website then sees your visit. In LetMeRemind, Settings, Privacy, “Privacy policy online” opens this page there: it is served by GitHub Pages, and it is the browser that loads it, not the app.</li>
 <li><strong>Crash reports and TestFlight</strong>: if you agreed, in iPhone Settings, to share analytics with app developers, Apple may send the developer crash reports and usage statistics, collected anonymously. If you test a version through TestFlight, it is TestFlight, not the app, that passes on to the developer: your name and email address if you were invited by email, not if you came through a public link; your iPhone model, a device identifier, its iOS version and its language; the version you installed, the number of installs, of sessions and of crashes, and the logs of those crashes. You cannot refuse this, except by no longer testing. And, only when you choose to send them, your screenshots and comments, with the state of the iPhone at that moment: time zone, carrier, connection type, battery, free space, processor type, screen resolution, and how long the app had been open. A screenshot shows what is on screen, your due dates and amounts included. The developer uses all this only to fix the app and passes it on to no one: Apple does not allow it.</li>
@@ -73,8 +75,10 @@
 <li>Deleting an item or a reminder removes it from the app; it is kept 30 more days, so that an import does not bring it back, then erased the next time the app opens.</li>
 <li>Deleting a document from its page erases it at once, with its file. The documents of a deleted item follow the 30-day rule.</li>
 <li>The notifications already shown for a due date you handled are removed.</li>
-<li>The app has no command that erases all your data at once: deleting the app erases its data from your iPhone. If the lock was on, iOS keeps its three items in the keychain until a new installation of LetMeRemind erases them when it first starts.</li>
-<li>Backups of the iPhone already made and exported files are not touched: you delete them in iCloud, on your computer, or in Files.</li>
+<li>The app keeps its 10 most recent backups: the eleventh removes the oldest, which the app names beforehand. To keep one longer, save it to Files. You delete a backup in Settings, Backups.</li>
+<li>In iCloud Drive, the app keeps the 10 most recent copies of this iPhone and erases the older ones. Deleting a backup with “Delete everywhere” also erases its copy from iCloud Drive, which the app can’t bring back; “Delete from this iPhone” keeps the copy. Turning off “Copy to iCloud Drive” lets you keep the copies already made, or erase them. A “Delete everywhere” that iCloud could not carry out at once is done at a later return to the app, even with the copy off: the app then goes to iCloud only for that. If iCloud does not answer when you erase the copies while turning the copy off, the app tells you and those copies stay: you delete them in Files. Copies can also be deleted in Files, and the app does not copy them again, unless you turn the copy off and on again. Those of another iPhone are deleted with “Delete these copies.”</li>
+<li>The app has no command that erases all your data at once: deleting the app erases its data from your iPhone, the backups kept in the app included. If the lock was on, iOS keeps its three items in the keychain until a new installation of LetMeRemind erases them when it first starts. iOS also keeps there the identifier the app gave the iPhone to name your backups: a new installation finds it again, and does not erase it.</li>
+<li>Backups of the iPhone already made, files saved to Files and copies in iCloud Drive are not touched: you delete them in iCloud, on your computer, or in Files; the copies in iCloud Drive, also in the app.</li>
 <li>What Apple passes on during a TestFlight test is kept by Apple, which says it keeps feedback for one year, and may keep crash logs and usage data until the bugs are fixed.</li>
 </ul>
 </section>
@@ -89,13 +93,14 @@
 <li><strong>Photos</strong>: no permission is needed, as the picker only gives the photo you choose.</li>
 <li><strong>Background App Refresh</strong>: turned off, notifications are rescheduled only when you open the app; those already scheduled still arrive.</li>
 <li><strong>Actions from a notification</strong>: in LetMeRemind, Settings, Security, “Unlock to act from a notification” makes “Paid,” “Done,” “Checked,” and “Snooze” ask you to unlock the iPhone first. It is off by default.</li>
+<li><strong>Copy to iCloud Drive</strong>: in LetMeRemind, Settings, Backups. Off by default; turning it off lets you keep the copies already made, or erase them.</li>
 </ul>
 </section>
 
 <section id="contact">
 <h2>Contact</h2>
 <p>LetMeRemind is published by Davy Ushaka Ishimwe. For any question about this policy: <a href="mailto:aadlm.ergonomic338@passmail.net">aadlm.ergonomic338@passmail.net</a>.</p>
-<p><strong>Your rights.</strong> LetMeRemind is published by an independent developer based in France. The developer holds no personal data about you, except, during a TestFlight test, what Apple passes on: for any request about that data, write to the address below; to stop, tap “Stop Testing” on the app’s information page in TestFlight. For the rest, there is nothing to access, correct, export or erase on your behalf: your data lives on your iPhone, under your control, and you delete it in the app or by deleting the app. For any question or request about your data, write to <a href="mailto:aadlm.ergonomic338@passmail.net">aadlm.ergonomic338@passmail.net</a>. Under the GDPR, you can also lodge a complaint with the French data protection authority, the CNIL (<a href="https://www.cnil.fr/en/">www.cnil.fr/en</a>).</p>
+<p><strong>Your rights.</strong> LetMeRemind is published by an independent developer based in France. The developer holds no personal data about you, except, during a TestFlight test, what Apple passes on: for any request about that data, write to the address below; to stop, tap “Stop Testing” on the app’s information page in TestFlight. For the rest, there is nothing to access, correct, export or erase on your behalf: your data lives on your iPhone and, if you turned on the copy, in your iCloud Drive, under your control, and you delete it in the app, by deleting the app, or in Files. For any question or request about your data, write to <a href="mailto:aadlm.ergonomic338@passmail.net">aadlm.ergonomic338@passmail.net</a>. Under the GDPR, you can also lodge a complaint with the French data protection authority, the CNIL (<a href="https://www.cnil.fr/en/">www.cnil.fr/en</a>).</p>
 <p>If this policy changes, the new version is published on this page, with its date.</p>
 </section>
 </main>
